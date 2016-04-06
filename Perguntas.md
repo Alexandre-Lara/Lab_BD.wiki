@@ -56,34 +56,12 @@
 
 **26. Quais as partes que compõem o plano de ensino?**
 
-**27. Quais são os possíveis membros do conselho de departamento?**
+**26. 1. Quais as informações que copõem os pareceres sobre o plano de ensino?**
+
+**27. Quais são os possíveis membros do conselho de departamento? Quais são os possíveis valores para a categoria e para a representação do membro?**
+
+**27. 1. O que é e o que deve ser armazenano sobre o documento de posse?**
 
 **28. Devem ser mantidos históricos de membros, reuniões e intervenções e/ou propostas?**
 
-
-
-**3. Quando a senhora diz Planos de Ensino, os dados que estão citados adiante cobrem todas as partes dos planos de ensino?**
-
-**4. O que a senhora espera que o sistema armazene sobre os pareces?**
-
-**5. O que consiste esse documento de posse?**
-
-**6. O que consiste esse documento - referente a reunião?**
-
-**7. O que é a categoria e a representação dos membros do conselho de departamento?**
-
-**8. A lista de prioridades de ofertas de disciplina dos docentes é para cada semestre ou fixo?**
-
-**9. Os cursos atendidos é referente a cada disciplina ou a cada turma?**
-
-
-
-**11. Quais são as razões para indeferimento?**
-
-**12. Como funciona a prioridade de inscrição?**
-
-**13. O que é alívio de carga horária? É em horas ou dias?**
-
-**14. Qual o número de docentes podem ser responsáveis por uma turma?**
-
-**15. Se o estudante/aluno não tem ano de ingresso?**
+**29. O que é e o que deve ser armazenado sobre os documentos da reunião?**
