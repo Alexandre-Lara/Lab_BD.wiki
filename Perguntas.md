@@ -28,15 +28,39 @@
 
 **15. O que é perfil e quais valores ele pode assumir? Ele pode mudar ao longo do tempo?**
 
-**15. O que é prioridade de inscrição e quais valores ele pode assumir? Ela pode mudar ao longo do tempo e para cada disciplina?**
+**16. O que é prioridade de inscrição e quais valores ele pode assumir? Ela pode mudar ao longo do tempo e para cada disciplina?**
 
 **17. O que é o IRA e quais os valores que ele pode assumir? Ele pode mudar ao longo do tempo?**
 
 **18. Devemos guardar alguma informação adicional sobre os docentes? Se sim, quais?**
 
-**19. Devem ser armazenadas as disciplinas que o docente oferece? Como deve ser feita a lista de prioridades destas disciplinas? 
+**19. Devem ser armazenadas as disciplinas que o docente oferece ou devo considerar todas as matérias do departamento?**
 
-**2. O qué exatamente significa alívio de carga horária?**
+**19. 1. Como deve ser feita a lista de prioridades destas disciplinas? Quais os valores de prioridade podem ser assumidos? Eles podem se repetir ou pode haver alguma disciplina que ele não ministra?**
+
+**20. O que exatamente significa alívio de carga horária? Quais informações devemos guardar sobre o alívio?**
+
+**20. 1. O alívio é dado por semestre, ano, ou é estático?**
+
+**20. 2. Devemos guardar o histórico de valores e razões para o alívio de carga horária para cada um dos docentes?**
+
+**21. Ao armazenar o cargo administrativo, deve-se manter o histórico sobre esses cargos?**
+
+**22. Quanto à licença, devemo guardá-la apenas se estiver ativa ou devemos guardar o histórico de licenças? Quais dados devemos armazenar sobre a licença (ex.: data de início, data de término, tipo/motivo da licença)?**
+
+**23. Deve-se manter o histórico dos níveis (ex.: efetivo, substituto etc.) pelos quais o professor já passou ou apenas o atual?**
+
+**24. Deve-se manter o histórico sobre a carga de cada semestre ou apenas a carga do semestre atual?**
+
+**25. O plano de ensino é referente à disciplina ou à turma?**
+
+**26. Quais as partes que compõem o plano de ensino?**
+
+**27. Quais são os possíveis membros do conselho de departamento?**
+
+**28. Devem ser mantidos históricos de membros, reuniões e intervenções e/ou propostas?**
+
+
 
 **3. Quando a senhora diz Planos de Ensino, os dados que estão citados adiante cobrem todas as partes dos planos de ensino?**
 
