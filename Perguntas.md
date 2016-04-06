@@ -1,6 +1,6 @@
 **1. O que é e o que deve ser armazenado sobre a disciplinas ofertadas?**
 
-**2.  O que é e o que deve ser armazenado sobre turmas?**
+**2. O que é e o que deve ser armazenado sobre turmas?**
 
 **3. O que é e o que deve ser armazenado sobre curso atendido?**
 
@@ -9,6 +9,18 @@
 **5. Número de créditos teóricos e práticos são referentes à turma ou à disciplina?**
 
 **6. Pré-requisitos são referentes à turma ou à disciplina?**
+
+**7. Qual o número mínimo, máximo e médio de docentes responsáveis por uma turma?**
+
+**8. Devemos guardar a turma na qual o aluno está matriculado, ou apenas a disciplina é o suficiente?**
+
+**9. Devemos guardar histórico de turmas/disciplinas cursadas pelo aluno?**
+
+**10. Como é feita a inscrição dos estudantes e como se dá o processo de deferimento ou indeferimento?**
+
+**11. O que são e o que deve ser armazenado sobre razões para indeferimento?**
+
+**12. Deve ser armazenada uma lista de espera dos alunos indeferidos?**
 
 
 **1. O que significa IRA e quais os valores que ele pode assumir?**
