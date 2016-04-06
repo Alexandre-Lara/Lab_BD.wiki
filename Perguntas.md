@@ -15,3 +15,11 @@
 **8. A lista de prioridades de ofertas de disciplina dos docentes é para cada semestre ou fixo?**
 
 **9. Os cursos atendidos é referente a cada disciplina ou a cada turma?**
+
+**10. O que é curso atendido?**
+
+**11. Quais são as razões para indeferimento?**
+
+**12. Como funciona a prioridade de inscrição?**
+
+**13. O que é alívio de carga horária? É em horas ou dias?**
