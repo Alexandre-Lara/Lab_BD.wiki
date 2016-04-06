@@ -22,8 +22,19 @@
 
 **12. Deve ser armazenada uma lista de espera dos alunos indeferidos?**
 
+**13. Quais dados pessoais dos estudantes devemos armazenar?**
 
-**1. O que significa IRA e quais os valores que ele pode assumir?**
+**14. O que é o RA e quais valores ele pode assumir? Ele pode mudar ao longo do tempo?**
+
+**15. O que é perfil e quais valores ele pode assumir? Ele pode mudar ao longo do tempo?**
+
+**15. O que é prioridade de inscrição e quais valores ele pode assumir? Ela pode mudar ao longo do tempo e para cada disciplina?**
+
+**17. O que é o IRA e quais os valores que ele pode assumir? Ele pode mudar ao longo do tempo?**
+
+**18. Devemos guardar alguma informação adicional sobre os docentes? Se sim, quais?**
+
+**19. Devem ser armazenadas as disciplinas que o docente oferece? Como deve ser feita a lista de prioridades destas disciplinas? 
 
 **2. O qué exatamente significa alívio de carga horária?**
 
