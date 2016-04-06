@@ -1,9 +1,14 @@
-**1. O que deve ser armazenado sobre a disciplina ofertada?**
+**1. O que é e o que deve ser armazenado sobre a disciplinas ofertadas?**
 
-**2.  O que deve ser armazenado sobre turmas?**
+**2.  O que é e o que deve ser armazenado sobre turmas?**
 
 **3. O que é e o que deve ser armazenado sobre curso atendido?**
 
+**4. Data e horário de aula são referentes à turma ou à disciplina?**
+
+**5. Número de créditos teóricos e práticos são referentes à turma ou à disciplina?**
+
+**6. Pré-requisitos são referentes à turma ou à disciplina?**
 
 
 **1. O que significa IRA e quais os valores que ele pode assumir?**
