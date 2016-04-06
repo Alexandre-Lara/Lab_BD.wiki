@@ -1,4 +1,12 @@
-**1. Como será o cálculo do IRA?**
+**1. O que deve ser armazenado sobre a disciplina ofertada?**
+
+**2.  O que deve ser armazenado sobre turmas?**
+
+**3. O que é e o que deve ser armazenado sobre curso atendido?**
+
+
+
+**1. O que significa IRA e quais os valores que ele pode assumir?**
 
 **2. O qué exatamente significa alívio de carga horária?**
 
@@ -16,7 +24,7 @@
 
 **9. Os cursos atendidos é referente a cada disciplina ou a cada turma?**
 
-**10. O que é curso atendido?**
+
 
 **11. Quais são as razões para indeferimento?**
 
@@ -24,4 +32,6 @@
 
 **13. O que é alívio de carga horária? É em horas ou dias?**
 
-**14. Qual o número de docentes podem ser responsáveis por uma turma ?**
+**14. Qual o número de docentes podem ser responsáveis por uma turma?**
+
+
