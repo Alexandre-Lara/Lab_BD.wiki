@@ -23,3 +23,5 @@
 **12. Como funciona a prioridade de inscrição?**
 
 **13. O que é alívio de carga horária? É em horas ou dias?**
+
+**14. Qual o número de docentes podem ser responsáveis por uma turma ?**
